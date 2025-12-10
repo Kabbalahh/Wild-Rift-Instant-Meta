@@ -1,0 +1,66 @@
+body {
+    background-color: #0a0a12; /* Cor escura estilo LoL */
+    color: #f0e6d2; /* Cor estilo dourado/texto */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #c8aa6e;
+    background: #1e2328;
+    color: white;
+    font-size: 18px;
+    box-sizing: border-box; /* Garante que o padding não quebre o layout */
+}
+
+.card {
+    background: #1e2328;
+    border: 1px solid #c8aa6e;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #c8aa6e;
+}
+
+.info h2 {
+    margin: 0 0 5px 0;
+    color: #c8aa6e;
+}
+
+.info p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.tag {
+    background: #0ac8b9;
+    color: #000;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8em;
+}

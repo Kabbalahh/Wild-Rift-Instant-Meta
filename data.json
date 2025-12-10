@@ -1,0 +1,20 @@
+﻿[
+  {
+    "id": "yasuo",
+    "name": "Yasuo",
+    "role": "Mid",
+    "tier": "S",
+    "runes": ["Conquistador", "Triunfo", "Osso Revestido", "Guloseima"],
+    "items": ["Espada do Rei", "Gume do Infinito", "Dança da Morte"],
+    "img": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yasuo_0.jpg"
+  },
+  {
+    "id": "jinx",
+    "name": "Jinx",
+    "role": "ADC",
+    "tier": "A",
+    "runes": ["Ritmo Fatal", "Caçador: Vampirismo", "Carapaça", "Manaflow"],
+    "items": ["Gume do Infinito", "Furacão de Runaan", "Canhão Fumegante"],
+    "img": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jinx_0.jpg"
+  }
+]
